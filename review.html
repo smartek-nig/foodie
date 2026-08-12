@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Foodie</title>
+    <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+    <nav class="review__nav">
+    <h4><a href="index.html">Foodie</a></h4>
+
+    <ul class="reviewlinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#orders">Order</a></li>
+        <li><a href="review.html">Reviews</a></li>
+    </ul>
+
+    <ul class="review-icons">
+        <li><a href="#cart"><i class="fa-solid fa-cart-shopping"></i></a></li>
+        <li><a href="#profile"><i class="fa-solid fa-circle-user"></i></a></li>
+    </ul>
+     </nav>
+    <br>
+    <hr>
+    
+    <!-- Review Section -->
+     
+    <h3>Give us your feedback</h3>
+    <form action="">
+
+        <label for="name">Name:</label><br>
+        <input type="text" id="name" name="name" placeholder="Enter your name">
+
+        <br><br>
+
+        <label for="email">Email:</label><br>
+        <input type="email" id="email" name="email" placeholder="Enter your email">
+
+        <br><br>
+        <label for="cat">Category:</label>
+        <select name="cat" id="cat">
+            <option value="">Review</option>
+            <option value="">Complaint</option>
+            <option value="">Advice</option>
+            <option value="">Others</option>
+        </select>
+
+        <br><br>
+        <label for="message">Message:</label><br>
+        <textarea name="message" id="message" placeholder="what is on your mind?"></textarea>
+
+        </form>
+</body>
+</html>
